@@ -1,3 +1,3 @@
 KSPA-LICENSE-1
-{"product":"kspa-team-office","kind":"license-list","issued":"2026-12-01T00:19:29.854Z","stop_all":false,"message":null,"seats":[{"id":"KSPA-E169-2E34-0EA7","until":null,"stop":false},{"id":"KSPA-9C5A-B652-2DD2","until":null,"stop":false},{"id":"KSPA-3878-C0C6-55CE","until":"2026-12-31","stop":false}]}
-n7L46DJA73+OS0um+27TLvvhR3LvaUsezJ02DUP6E2JuUoj5WWeWf5GZNVxxJKrFwmME2BZFsX36/cwDhT8vCg==
+{"product":"kspa-team-office","kind":"license-list","issued":"2026-12-03T06:29:44.927Z","stop_all":false,"message":null,"seats":[{"id":"KSPA-E169-2E34-0EA7","until":null,"stop":false},{"id":"KSPA-9C5A-B652-2DD2","until":null,"stop":false},{"id":"KSPA-3878-C0C6-55CE","until":"2026-12-31","stop":false},{"id":"KSPA-1E01-AF79-066E","until":"2027-04-17","stop":false}]}
+osALWX56e5fp9lSiPAN8nX4ot8uyTtSrjfq+lYEoQ6FuAcKE85pcC8G7iDlM8xZdt4ZHfpzPf9rcjBFlfKO5CA==
